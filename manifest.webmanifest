@@ -1,0 +1,10 @@
+{
+  "name": "TempMail Pro 2027",
+  "short_name": "TempMail",
+  "description": "Disposable email with 10 free services and automatic OTP detection",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1017",
+  "theme_color": "#5b5bd6",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
