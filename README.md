@@ -1,5 +1,9 @@
 # 💌 TempMail Pro 2027 (v3)
 
+**🔗 Live app: [manishter.github.io/tempmail](https://manishter.github.io/tempmail/)**: a free temp mail / disposable email / throwaway inbox that catches OTP codes automatically.
+
+![TempMail Pro: free temporary email that catches your OTP codes](og-image.png)
+
 Disposable email inbox with **10 free services**, **40+ domains**, **up to 5 inboxes at once**, **QR codes**, automatic failover, and OTP / verification-link detection. Pure HTML, CSS and JS, with no build step and no dependencies.
 
 **Run it:** open `index.html` in a browser.

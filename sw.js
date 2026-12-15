@@ -1,5 +1,5 @@
 // TempMail Pro service worker: caches the app shell only (never mail API calls).
-const CACHE = 'tempmail-pro-v3';
+const CACHE = 'tempmail-pro-v3.2';
 const SHELL = ['./', 'index.html', 'styles.css', 'script.js', 'icon.svg', 'manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

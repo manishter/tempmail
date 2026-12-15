@@ -488,3 +488,28 @@ button.chip { cursor: copy; }
 .address .dom { display: inline-block; }
 .inbox-tabs { mask-image: linear-gradient(90deg, #000 calc(100% - 24px), transparent); -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 24px), transparent); padding-right: 24px; }
 .inbox-tabs.single { mask-image: none; -webkit-mask-image: none; }
+
+/* ===== About / FAQ (SEO content) ===== */
+.seo-info {
+  max-width: 1200px; margin: 8px auto 24px; padding: 28px clamp(16px, 4vw, 40px);
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  width: calc(100% - 48px);
+}
+.seo-info h2 { font-size: 1.3rem; margin: 22px 0 10px; letter-spacing: -.3px; }
+.seo-info h2:first-child { margin-top: 0; }
+.seo-info p { color: var(--muted); }
+.seo-info strong { color: var(--text); }
+.seo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 18px; }
+.seo-grid > div { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+.seo-grid h3 { font-size: 1rem; margin-bottom: 4px; }
+.seo-grid p { font-size: .9rem; }
+.seo-steps { padding-left: 22px; color: var(--muted); display: grid; gap: 6px; }
+.seo-info details { border-top: 1px solid var(--border); padding: 12px 0; }
+.seo-info details:last-of-type { border-bottom: 1px solid var(--border); }
+.seo-info summary { cursor: pointer; font-weight: 600; }
+.seo-info details p { margin-top: 8px; font-size: .95rem; }
+.footer a { color: inherit; font-weight: 600; }
+@media (max-width: 600px) { .seo-info { width: calc(100% - 24px); padding: 20px 16px; } }
+@media (max-width: 900px) { .seo-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .seo-grid { grid-template-columns: 1fr; } }
